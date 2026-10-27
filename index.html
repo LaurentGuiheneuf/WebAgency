@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./assets/css/style.css">
+    <title>WebAgency</title>
+</head>
+<body>
+    <header>
+        <img src="./assets/images/logoWebAgency.png" alt="Logo de l'entreprise WebAgency." width="200">
+        <nav>
+            <ul>
+                <li><a href="#">Accueil</a></li>
+                <li><a href="#">Services</a></li>
+                <li><a href="#">Portfolio</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="slider">
+            <h1><span class="marque">WEBAGENCY</span> : L'AGENCE DE TOUS VOS PROJETS !</h1>
+            <img src="./assets/images/Slider/bg1.jpg" alt="Image d'une jeune fille qui nous montre ses mains pleines de peintures" width="1600" height="900">
+            <h2>Vous avez un projet web ? La WebAgency vous aide à le réaliser.</h2>
+            <a class="btn" href="#">Plus d'infos</a>
+        </section>
+    
+        <section id="services">
+            <h2>Nos services</h2>
+            <p class="repere" aria-hidden="true"></p>
+            <p>De taille humaine, notre agence vous accompagne du début à la fin de votre projet. Nos experts vous aident à otpimiser l'expérience utilisateur et tirer le meilleur potentiel de chaque support du web au mobile.</p>
+        </section>
+
+        <section id="atouts" class="deux-colonnes">
+            <img src="./assets/images/imgMacBook.png" alt="Description de l'image" width="800" height="600">
+
+            <ul class="liste-logos">
+                <li>
+                    <span class="orbite"><img src="./assets/images/chart-line-solid-full.svg" alt="" width="25" height="25"></span>
+                    <div class="texte">
+                        <p class="titre">UX Design</p>
+                        <p>Une équipe passionnée qui place l'utilisateur final au centre de sa démarche pour une technologie plus humaine.</p>
+                    </div>
+                </li>
+                <li>
+                    <span class="orbite"><img src="./assets/images/coins-solid-full.svg" alt="" width="25" height="25"></span>
+                    <div class="texte">
+                        <p class="titre">UI Design</p>
+                        <p>Unen interface optimisée qui permet à voter site web de rester à la page au gré des évolutions techniques et des nouveaux usages.</p>
+                    </div>
+                </li>
+                <li>
+                    <span class="orbite"><img src="./assets/images/cubes-solid-full.svg" alt="" width="25" height="25"></span>
+                    <div class="texte">
+                        <p class="titre">SEO</p>
+                        <p>Nos experts en référencement vous permettent d'améliorer le positionnement de votre site afin d'augmenter votre conversion.</p>
+                    </div>
+                </li>
+            </ul>
+        </section>
+        <section id="projets">
+        
+            <h2>Nos projets</h2>
+            <p class="repere" aria-hidden="true"></p>
+            <p>Beaucoup d'entreprises et particuliers nous ont faits confiance pour leur projets! Découvrez une sélection de nos réalisations tendances, modernes et innovantes.</p>
+            <nav>
+                <ul>
+                    <li><a href="#">Tous</a></li>
+                    <li><a href="#">Créations</a></li>
+                    <li><a href="#">Corporate</a></li>
+                    <li><a href="#">Portfolio</a></li>
+                </ul>
+            </nav>
+            <div class="galerie">
+                <figure>
+                    <img src="./assets/images/Portfolio/01.jpg" alt="Paire de lunette">
+                    <figcaption>Paire de lunette </figcaption>
+                </figure>
+                <figure>
+                    <img src="./assets/images/Portfolio/02.jpg" alt="Lapinou">
+                    <figcaption>Lapinou </figcaption>
+                </figure>
+                <figure>
+                    <img src="./assets/images/Portfolio/03.jpg" alt="Pompadour">
+                    <figcaption>Pompadour </figcaption>
+                </figure>
+                <figure>
+                    <img src="./assets/images/Portfolio/04.jpg" alt="Cahier">
+                    <figcaption>Cahier </figcaption>
+                </figure>
+                <figure>
+                    <img src="./assets/images/Portfolio/05.jpg" alt="Sac de course">
+                    <figcaption>Sac de coourses </figcaption>
+                </figure>
+                <figure>
+                    <img src="./assets/images/Portfolio/06.jpg"alt="Paysage">
+                    <figcaption>Paysage </figcaption>
+                </figure>
+                <figure>
+                    <img src="./assets/images/Portfolio/07.jpg" alt="Décollage fusée">
+                    <figcaption>Décollage fusée </figcaption>
+                </figure>
+                <figure>
+                    <img src="./assets/images/Portfolio/08.jpg" alt="Nécessaire de bureau">
+                    <figcaption>Nécessaire de bureau </figcaption>
+                </figure>
+            </div>
+        </section>
+
+    <section id="contact" class="contact">
+        <img src="./assets/images/imgMaps.png" alt="" width="1000" height="562">
+
+        <form class="formulaire" action="#" method="post">
+            <h2>Contactez-nous</h2>
+            <p>WebAgency SAS</p>
+            <p>123 rue Jules Verne 44570 Trignac</p>
+            <p>Tél : 01 02 03 04 05</p>
+            <label for="nom">Nom</label>
+            <input type="text" id="nom" name="nom" autocomplete="name" required>
+
+            <label for="email">Adresse email</label>
+            <input type="email" id="email" name="email" autocomplete="email" required>
+
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="4" required></textarea>
+
+            <button type="submit">Envoyer</button>
+        </form>
+    </section>
+
+    </main>
+
+    <footer>
+    </footer>
+</body>
+</html>
